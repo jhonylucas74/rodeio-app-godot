@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3 uid="uid://cy2sywtv40jlm"]
+
+[ext_resource type="Texture2D" uid="uid://c7ya0xxx3sfls" path="res://addons/extra-components/Images/EmptyState.png" id="1_xy8oi"]
+
+[node name="EmptyState" type="MarginContainer" unique_id=953572326]
+offset_top = 150.0
+offset_right = 119.0
+offset_bottom = 150.0
+size_flags_horizontal = 3
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="EmptyState" type="VBoxContainer" parent="." unique_id=375642341]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="EmptyState" unique_id=2130909322]
+modulate = Color(1, 1, 1, 0.60784316)
+layout_mode = 2
+texture = ExtResource("1_xy8oi")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="EmptyState" unique_id=751214858]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7607843, 0.7607843, 0.7607843, 1)
+text = "Sem dados!"
+horizontal_alignment = 1

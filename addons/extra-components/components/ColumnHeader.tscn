@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3 uid="uid://diwouip2eif5b"]
+
+[ext_resource type="Texture2D" uid="uid://ls1g6claq1p4" path="res://UI/Icons/arrows.png" id="1_4mksj"]
+[ext_resource type="Script" uid="uid://br883mopmpdnn" path="res://addons/extra-components/Scripts/ColumnHeader.gd" id="1_7cfet"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uw6j2"]
+bg_color = Color(0.12156863, 0.12941177, 0.16078432, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[node name="ColumnHeader" type="Panel" unique_id=1975172894 node_paths=PackedStringArray("label", "sort_button")]
+custom_minimum_size = Vector2(0, 30)
+theme_override_styles/panel = SubResource("StyleBoxFlat_uw6j2")
+script = ExtResource("1_7cfet")
+label = NodePath("MarginContainer/HBoxContainer/Label")
+sort_button = NodePath("MarginContainer/HBoxContainer/Button")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2122571552]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=615585736]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer" unique_id=914320292]
+layout_mode = 2
+text = "Column"
+
+[node name="Control" type="Control" parent="MarginContainer/HBoxContainer" unique_id=1631465248]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Button" type="Button" parent="MarginContainer/HBoxContainer" unique_id=801716492]
+layout_mode = 2
+icon = ExtResource("1_4mksj")
